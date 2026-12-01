@@ -1,0 +1,11 @@
+ID,Name,Age,Income,Join_Date,City
+1,john ,25,50000,2020-01-10,Mumbai
+2,MARY,35,70000,2021-03-15, mumbai
+3,Bob,45,120000,2020-02-20,Pune
+4,Alice,,85000,2020-05-30,MUMBAI
+5,Charlie,28,85000,2019-09-10,
+6,Unknown,38,,2021-12-25,pune
+7,David,50,950000,2020-10-01,Mumbai
+8,Emma,30,45000,2018-07-18,Pune
+9,Frank,22,52000,2022-04-05,Mumbai
+10,Grace,70,220000,2020-01-15,Mumbai
